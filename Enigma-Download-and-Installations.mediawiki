@@ -7,9 +7,9 @@ If you encounter problems you can check out our [[Troubleshoot|troubleshooting g
 == Setup ==
 {|
 |- 
-|[[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Windows.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Linux.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-FreeBSD.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Apple.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Android.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px_opensuse_.png]] ||]
+|[[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Windows.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Linux.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-FreeBSD.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Apple.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Android.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px_opensuse_.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Raspberry_pi.png]] || ]
  |- align="center"
-|| [[Install:Windows|Windows]] || [[Install:Linux|Linux]] || [[Install:FreeBSD|FreeBSD]] || [[Install:Macintosh|Macintosh]] || [[Install:Android|Android]] || [[Install:Opensuse|Opensuse]]
+|| [[Install:Windows|Windows]] || [[Install:Linux|Linux]] || [[Install:FreeBSD|FreeBSD]] || [[Install:Macintosh|Macintosh]] || [[Install:Android|Android]] || [[Install:Opensuse|Opensuse]] || [[Install:Raspberry PI|Raspberry PI]] 
 |}
 You can find instructions for your platform by selecting the links above. If your platform is not listed, it may or may not be supported. You're welcome to try and install ENIGMA anyways either using any of the above methods, or by checking out from the [[Install:Git|Repository]], and let us know if it works. Please also share any additional steps you may have needed to get it to work.
 
