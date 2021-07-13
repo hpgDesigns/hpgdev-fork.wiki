@@ -1,0 +1,27 @@
+Welcome to the Enigma-dev wiki!
+
+ENIGMA is capable of running on multiple platforms as well as compiling and exporting to those target platforms. We plan to maintain setup packages and installers for most mainstream platforms.
+
+If you encounter problems you can check out our [[Troubleshoot|troubleshooting guide]] as well as [[ENIGMA:FAQ|frequently asked questions]]. You can also post on the [http://enigma-dev.org/forums forum] or visit our [http://enigma-dev.org/forums/index.php?board=45.0 IRC] channel. Once the installation is complete it's advisory to test if everything is working by simply running an empty game. This is recommended to give the engine a chance to fully compile without error. After an empty game is run, subsequent games should compile much faster and you can proceed to [[Tutorial:Compiling_a_sample_game|compile a sample game]].
+
+== Setup ==
+{|
+|- 
+|[[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Windows.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Linux.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-FreeBSD.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Apple.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px-Android.png]] || [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/75px/75px_opensuse_.png]] ||]
+ |- align="center"
+|| [[Install:Windows|Windows]] || [[Install:Linux|Linux]] || [[Install:FreeBSD|FreeBSD]] || [[Install:Macintosh|Macintosh]] || [[Install:Android|Android]] || [[Install:Opensuse|Opensuse]]
+|}
+You can find instructions for your platform by selecting the links above. If your platform is not listed, it may or may not be supported. You're welcome to try and install ENIGMA anyways either using any of the above methods, or by checking out from the [[Install:Git|Repository]], and let us know if it works. Please also share any additional steps you may have needed to get it to work.
+
+The following are requirements for all platforms:
+* <b>Java Runtime Environment</b>: Supported [http://www.java.com/en/ Java] versions are 1.7 (Java 7) or higher. The Oracle JDK is recommended, but you are free to try OpenJDK. The [[LateralGM]] IDE which is included with ENIGMA is a Java program which supports both 32bit and 64bit but it must match the architecture ENIGMA is compiled with, see [[Install:Parallel Java|Java Parallelization]] for more details.<br>
+* <b>Java Native Access</b>: Used for Java programs to make native callbacks to libraries, version 4.0 or later is required for ARM CPU's. Do not worry about this as the correct JNA is included with any prebuilt packages.
+
+Other components such as the latest LateralGM and plugin build that are used to generate these releases can be found on the page [[Install:Extra Packages|extra packages]] along with an open source gratis Drag and Drop action editor and a free and open source image manipulation program.
+
+[[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/300px-Gplv3-127x51.png]]<br>
+ENIGMA and its related projects are licensed under GNU GPL v3, please read [[License|licensing]] for more information.
+
+__NOTOC__
+
+
