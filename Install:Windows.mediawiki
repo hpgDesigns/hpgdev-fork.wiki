@@ -9,7 +9,6 @@
 These steps will help you configure an ENIGMA setup using the modern MSYS2 project. This setup better facilitates both 32-bit and 64-bit compilation and is the current recommended way to install ENIGMA.
 
 ==== - Step 1: Install MSYS2 ====
- 
 * First thing, you will want to download and install MSYS2 by following these instructions ('''all the way to step 8'''): http://www.msys2.org/
 * '''(make sure to download the 86_64 version if you are on 64-bit Windows)!'''
 : '''NOTE:''' The x86_64 download button will support compilation of both 32-bit and 64-bit games so you can download either if you're on a 32-bit system. When it asks you to reopen Msys is will likely be located inside C:/msys64 or C:/msys32 and you should open msys.exe
@@ -24,7 +23,7 @@ These steps will help you configure an ENIGMA setup using the modern MSYS2 proje
 
 :- For 64 bit Windows run this:
 {|- 
-| <code>sudo pacman -Sy git make mingw-w64-x86_64-gcc mingw-w64-x86_64-boost mingw-w64-x86_64-protobuf mingw-w64-x86_64-libpng mingw-w64-x86_64-rapidjson mingw-w64-x86_64-pugixml mingw-w64-x86_64-yaml-cpp mingw-w64-x86_64-openal mingw-w64-x86_64-dumb mingw-w64-x86_64-libvorbis mingw-w64-x86_64-libogg mingw-w64-x86_64-flac mingw-w64-x86_64-mpg123 mingw-w64-x86_64-libsndfile mingw-w64-x86_64-zlib mingw-w64-x86_64-libffi mingw-w64-x86_64-box2d mingw-w64-x86_64-glew mingw-w64-x86_64-glm mingw-w64-x86_64-alure mingw-w64-x86_64-grpc mingw-w64-x86_64-SDL2 mingw-w64-x86_64-pkg-config</code> ||
+| <code>sudo pacman -Sy git make mingw-w64-x86_64-gcc mingw-w64-x86_64-boost mingw-w64-x86_64-protobuf mingw-w64-x86_64-libpng mingw-w64-x86_64-rapidjson mingw-w64-x86_64-pugixml mingw-w64-x86_64-yaml-cpp mingw-w64-x86_64-openal mingw-w64-x86_64-dumb mingw-w64-x86_64-libvorbis mingw-w64-x86_64-libogg mingw-w64-x86_64-flac mingw-w64-x86_64-mpg123 mingw-w64-x86_64-libsndfile mingw-w64-x86_64-zlib mingw-w64-x86_64-libffi mingw-w64-x86_64-box2d mingw-w64-x86_64-glew mingw-w64-x86_64-glm mingw-w64-x86_64-alure mingw-w64-x86_64-grpc mingw-w64-x86_64-SDL2 mingw-w64-x86_64-pkg-config</code>||
 |}
 Or for 32 bit Windows run:<br>
 {|-
@@ -60,6 +59,7 @@ Misc packages you may optionally install for some extensions include:
 : '''NOTE:''' This method of launching LGM using MSYS2 is recommended over double-clicking the jar because the environment will be configured correctly so that it includes MinGW for ENIGMA to find it.
 
 
+
 === Troubleshooting ===
 
 ==== - Cannot find libcompileEGMf ====
@@ -80,29 +80,27 @@ Compiler build errors should essentially never happen. They likely mean ENIGMA i
 
 As long as the C++ parser ([[JDI]]) has been around, it's had various problems with reading various different C++ standard libraries. It surfaces those problems as non-fatal errors, and continues reading. Normally, this is perfectly fine. You just get a stream of garbage like this:
 
-<syntaxhighlight lang="text">Creating swap.
-Dumping whiteSpace definitions...
-Opening ENIGMA for parse...
-ERROR(D:/msys/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/8.3.0/../../../../include/c++/8.3.0//bits/stl_multimap.h,70,14): Expected opening triangle bracket for template definition before ';' token
-ERROR(__DEFINE_CPP_OVERLOAD_SECURE_FUNC_0_1,3,26): Expected return type for template function at this point
-ERROR(__DEFINE_CPP_OVERLOAD_SECURE_FUNC_0_2,3,19): Expected return type for template function at this point
-...
-ERROR(__DEFINE_CPP_OVERLOAD_SECURE_FUNC_0_3,3,19): Expected return type for template function at this point
-ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,44,11): Expected namespace name here.
-ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,44,11): Premature abort caused by '{' token here; relaunching
-</syntaxhighlight>
+  Creating swap.
+   Dumping whiteSpace definitions...
+   Opening ENIGMA for parse...
+   ERROR(D:/msys/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/8.3.0/../../../../include/c++/8.3.0//bits/stl_multimap.h,70,14): Expected opening       triangle bracket for template definition before ';' token
+   ERROR(__DEFINE_CPP_OVERLOAD_SECURE_FUNC_0_1,3,26): Expected return type for template function at this point
+   ERROR(__DEFINE_CPP_OVERLOAD_SECURE_FUNC_0_2,3,19): Expected return type for template function at this point
+   ...
+   ERROR(__DEFINE_CPP_OVERLOAD_SECURE_FUNC_0_3,3,19): Expected return type for template function at this point
+   ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,44,11): Expected namespace name here.
+   ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,44,11): Premature abort caused by '{' token here; relaunching
+
 
 There is nothing to worry about, above. But some errors are more erroneous than others:
 
-<syntaxhighlight lang="text">
 Creating swap.
-Dumping whiteSpace definitions...
-Opening ENIGMA for parse...
-ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,22,34): Could not find map
-ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,23,33): Could not find vector
-ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,24,29): Could not find cstring
-ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,25,19): Could not find cstddef
-</syntaxhighlight>
+   Dumping whiteSpace definitions...
+   Opening ENIGMA for parse...
+   ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,22,34): Could not find map
+   ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,23,33): Could not find vector
+   ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,24,29): Could not find cstring
+   ERROR(ENIGMAsystem/SHELL/Universal_System/lua_table.h,25,19): Could not find cstddef
 
 Those errors are bad. They mean ENIGMA has no idea how to talk to GCC, and they'll likely lead to engine build errors. If you don't see "Could not find ..." errors, though, rest assured; the normal onslaught of a few dozen errors is fine. If you ''are'' getting "could not find..." errors, something is probably wrong.
 
