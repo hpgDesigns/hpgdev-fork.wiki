@@ -1,7 +1,10 @@
-'''Question: What kind of games can I make with ENIGMA?'''<br>
+'''Frequently Asked Questions'''
+------------------------------------------------------------
+
+'''Question: What kind of games can I make with Enigma'''
 *''Answer'': ENIGMA is a general purpose game engine with a compiler that can be used to create a variety of games including Strategy, Simulation, Shooting, Platforming, and Racing.
 
-'''Question: Can I use LateralGM without ENIGMA?'''<br>
+'''Question: Can I use LateralGM without ENIGMA?'''
 *''Answer'': Yes you certainly can! However ENIGMA provides the capability to actually compile your games, it serves as a compiler and an engine. So if you use [[LateralGM]] by itself you will only be able to edit and save projects, you can obtain [[LateralGM]] by itself on the [[Install:Extra_Packages|Extra Packages]] page.
 
 '''Question: Can I sell my games made with ENIGMA?'''<br>
@@ -21,6 +24,3 @@
 
 '''Question: Can I contribute to ENIGMA?'''
 *''Answer'': Yes you certainly may, we welcome contributions from the community. We ask that you follow some simple [[coding conventions]] for [[Patch submission|submitting changes]].
-
-{{Languages|ENIGMA:FAQ}}
-{{DISPLAYTITLE:Frequently Asked Questions}}
