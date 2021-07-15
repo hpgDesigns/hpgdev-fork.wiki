@@ -1,0 +1,86 @@
+[[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/Archlinux-logo.png]]
+
+The recommended way to install ENIGMA on Linux is by using the source code. Arch Linux users should follow the instructions below and Debian users can follow the [[Install:Linux|Debian Installation instructions]].
+
+'''Build from the AUR''': On Arch Linux you can build directly from Git via the AUR at https://aur.archlinux.org/packages/enigma-dev-git/ (or using ''yaourt -S enigma-dev-git'' ). This takes care of dependencies, configuration and uninstalling safely for you. '''PLEASE NOTE''': This package is outdated (Last Updated: 2016-09-23 20:22) and due to this stability cannot be guaranteed. 
+
+* '''For a much more modern release of ENIGMA, read on down below'''...
+
+* '''Check-out the ENIGMA repo''': The primary way to do this is by referring to the [[Install:Git|Git installation guide]].
+In addition, there is an easier method for those of which whom use Arch Linux based distributions:
+<br />
+{|class="wikitable collapsible"
+! Easy method for Arch and Manjaro users
+|-
+|-
+| On Arch Linux simply copy and paste this code into a file called "install.sh" and run it. If it doesn't run make sure you have given it permission to be run as an executable.<br /> 
+<br />
+//#!/bin/bash <br /> 
+cd ~/ <br /> 
+echo "Installing dependencies..."
+<br /> 
+sudo pacman -Sy wget git gcc gdb make pkg-config protobuf protobuf-c zlib glew glm libpng glu mesa openal libogg alure mpg123 fluidsynth libvorbis vorbis-tools box2d dumb sdl2 freetype2 libffi libx11 libxrandr libxinerama jre-openjdk jdk-openjdk pkg-config rapidjson yaml-cpp boost pulseaudio pugixml zenity kdialog
+<br /> 
+echo "Downloading Enigma..."
+<br /> 
+git clone git://github.com/enigma-dev/enigma-dev.git <br /> 
+cd enigma-dev
+<br /> 
+echo "Downloading easy startup script..."
+<br /> 
+wget https://pastebin.com/raw/aBAU4j3C -O start.sh 
+<br /> 
+sed -i -e 's/\r$//' start.sh
+<br /> 
+echo "Correcting permissions..."
+<br /> 
+chmod +x start.sh
+<br /> 
+chmod +x install.sh
+<br /> 
+echo "Installing..."<br /> 
+./install.sh
+<br /> 
+echo "Rebuilding compiler..."
+<br /> 
+make clean
+<br /> 
+make
+<br /> 
+echo "Done, to start Enigma just run ~/enigma-dev/start.sh"
+</syntaxhighlight>
+|}
+
+== Install Dependencies ==
+* '''Prerequisites''': GNU GCC G++ Compiler, [[Revision control#Git|Git Client]], [[Java]]
+
+* '''The following dependencies will be installed for ENIGMA and the games it creates''':
+    sudo pacman -Sy wget git gcc gdb make pkg-config protobuf protobuf-c zlib glew glm libpng glu mesa openal 
+                    libogg alure mpg123 fluidsynth libvorbis vorbis-tools box2d dumb sdl2 freetype2 libffi 
+                    libx11 libxrandr libxinerama jre-openjdk jdk-openjdk pkg-config rapidjson yaml-cpp boost 
+                    pulseaudio pugixml zenity kdialog
+* '''These may be needed to be installed on end-users' computers that run your games''':
+    sudo pacman -Sy zlib glew glm libpng glu mesa openal libogg alure mpg123 fluidsynth libvorbis vorbis-tools 
+                    box2d dumb sdl2 freetype2 libffi libx11 libxrandr libxinerama zenity kdialog
+* '''End-users' won't need all of those dependencies, depending on the features used'''...
+
+Please start a topic on the [https://enigma-dev.org/forums/ forums] if you are unsure which dependencies your game needs.
+
+== Download ENIGMA ==
+'''ENIGMA can be downloaded using the following git command''':
+    git clone git://github.com/enigma-dev/enigma-dev.git
+
+== Install IDE + Plugin ==
+'''You will also need the LateralGM and ENIGMA plugin binaries'''; they can be installed 1 of 3 ways.
+
+1) You can install those automatically by running the install script in the enigma-dev folder:
+    cd ~/enigma-dev
+    ./install.sh
+
+2) Invoking python, (only if you have python 2.6 or python 3+ installed), on "install.py":
+    cd ~/enigma-dev
+    python install.py
+
+3) Or you can obtain them manually per [[Install:Extra_Packages|these instructions]].
+
+{{DISPLAYTITLE:Arch Linux Installation}}
