@@ -1,4 +1,4 @@
-[[File:Lateralgm ide native look.png|thumb|lateralgm native appearance]]
+[[https://upload.wikimedia.org/wikipedia/commons/d/db/Lateralgm_ide_native_look.png | thumb| 400px]]
 LateralGM (LGM) is an alternate [[Game Maker]] [[Integrated development environment|IDE]] founded by [[User:IsmAvatar|IsmAvatar]] that is compatible with both [[ENIGMA]] and Game Maker. It can be used to edit projects, but cannot run them without the use of an additional plugin. It has many other uses, including GM8 -> GM6/7 conversion. It is written in [[Java]].
 
 Several rewrites have been attempted:
@@ -8,7 +8,7 @@ Several rewrites have been attempted:
 Within the ENIGMA project, LateralGM is everything you see visually that does not involve the ENIGMA Build menu. It supports theming and customization and has preferences that even include a non drag and drop mode for people who only want to code.
 
 == Compiler ==
-[[ Image:Lgm_ide.png | thumb | 400px | The LateralGM IDE in use with native look and feel on Windows 10 ]]
+[[ Image:Lateralgm ide native look.png | thumb | 400px | The LateralGM IDE in use with native look and feel on Windows 10 ]]
 Through the use of The [[Plugin]], LGM may interface with ENIGMA so as to provide compiling and running of the projects. The LGM and ENIGMA projects are largely independent and modular, so that you can usually plug in a newer or older version of either and both will usually still function normally. Normally, when you obtain ENIGMA, it includes LateralGM and the relevant plugin. You can optionally download and use LateralGM by itself from the [[Install:Extra Packages|extra packages]] page.
 
 == Modularity ==
