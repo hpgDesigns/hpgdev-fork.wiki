@@ -19,7 +19,7 @@ In addition, there is an easier method for those of which whom use Arch Linux ba
 cd ~/ <br /> 
 echo "Installing dependencies..."
 <br /> 
-sudo pacman -Sy wget git gcc gdb make pkg-config protobuf protobuf-c zlib glew glm libpng glu mesa openal libogg alure mpg123 fluidsynth libvorbis vorbis-tools box2d dumb sdl2 freetype2 libffi libx11 libxrandr libxinerama jre-openjdk jdk-openjdk pkg-config rapidjson yaml-cpp boost pulseaudio pugixml zenity kdialog
+sudo pacman -Sy wget git gcc gdb grpc make pkg-config protobuf protobuf-c zlib glew glm libpng glu mesa openal libogg alure mpg123 fluidsynth libvorbis vorbis-tools box2d dumb sdl2 freetype2 libffi libx11 libxrandr libxinerama jre-openjdk jdk-openjdk pkg-config rapidjson yaml-cpp boost pulseaudio pugixml zenity kdialog
 <br /> 
 echo "Downloading Enigma..."
 <br /> 
@@ -55,9 +55,9 @@ echo "Done, to start Enigma just run ~/enigma-dev/start.sh"
 * '''Prerequisites''': GNU GCC G++ Compiler, [[Revision control#Git|Git Client]], [[Java]]
 
 * '''The following dependencies will be installed for ENIGMA and the games it creates''':
-    sudo pacman -Sy wget git gcc gdb make pkg-config protobuf protobuf-c zlib glew glm libpng glu mesa openal 
+    sudo pacman -Sy wget git gcc gdb grpc make pkg-config protobuf protobuf-c zlib glew glm libpng glu mesa openal 
                     libogg alure mpg123 fluidsynth libvorbis vorbis-tools box2d dumb sdl2 freetype2 libffi 
-                    libx11 libxrandr libxinerama jre-openjdk jdk-openjdk pkg-config rapidjson yaml-cpp boost 
+                    libx11 libxrandr libxinerama jre-openjdk jdk-openjdk rapidjson yaml-cpp boost 
                     pulseaudio pugixml zenity kdialog
 * '''These may be needed to be installed on end-users' computers that run your games''':
     sudo pacman -Sy zlib glew glm libpng glu mesa openal libogg alure mpg123 fluidsynth libvorbis vorbis-tools 
