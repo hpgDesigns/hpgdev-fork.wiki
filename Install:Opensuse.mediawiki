@@ -14,7 +14,7 @@ The recommended way to install Enigma on Linux-based systems is through the sour
 cd ~/
 <br />
 echo "Installing dependencies..."<br />
- sudo zypper install git gcc gdb pkgconf protobuf-devel protobuf-c zlib-devel glew glew-devel glm-devel glu-devel Mesa openal-soft-tools 
+sudo zypper install git gcc gdb grpc pkgconf protobuf-devel protobuf-c zlib-devel glew glew-devel glm-devel glu-devel Mesa openal-soft-tools 
  libogg-devel alure-devel libvorbis-devel vorbis-tools libBox2D-devel libSDL2-devel libfreetype6 libffi-devel libX11-devel libXrandr-devel
  libXinerama-devel rapidjson-devel yaml-cpp-devel boost-devel pulseaudio pugixml-devel libgme-devel 
 echo "Downloading Enigma..."
