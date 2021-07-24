@@ -28,14 +28,20 @@ Note that most of these game were made in Game Maker, but ENIGMA can directly co
 
 == The ENIGMA Team ==
 ENIGMA is developed and maintained by a growing number of individuals.
-{|class="wikitable collapsible"
-! Mission Control
+{| class="wikitable"
 |-
+|+Mission Control      
+|-
+|-
+|[[fundies]] ||Defacto leader of ENIGMA. Co-developer of RadialGM; Wrote emake and implemented continuous integration. Also responsible for SDL platform, android support and much much more. 
+|-
+|[[Josh Ventura]] ||Started the ENIGMA project. Primary developer; wrote most major systems including the parsers. 
+|-
+|[[IsmAvatar]] || Started the LateralGM project. Also wrote the XLib code that enables ENIGMA to work on Linux, a BBox-based collision system, and a Berkeley sockets-based networking system for ENIGMA. Sponsored a large portion of the funds to getting a dedicated server for the project. 
+|-
+|[[Anigma or Goombert]] || Works on the core game engine, author of the Box2D and Bullet physics extensions, also a designer of this Wiki and has documented it a lot, also the lead developer of the C++ rewrite of LateralGM. Goombert is a network, graphics, physics and collision, and just a general developer for ENIGMA, and can also do web and interface development. 
 |-
 |
-[[fundies]]<br>
-Defacto leader of ENIGMA. Co-developer of RadialGM; Wrote emake and implemented continuous integration. Also responsible for SDL platform, android support and much much more.
-|- 
 
 
 |}
