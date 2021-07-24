@@ -28,8 +28,14 @@ Note that most of these game were made in Game Maker, but ENIGMA can directly co
 
 == The ENIGMA Team ==
 ENIGMA is developed and maintained by a growing number of individuals.
-
-
-Mission Control<br>
+{|class="wikitable collapsible"
+! Mission Control
+|-
+|-
+|
 [[fundies]]<br>
 Defacto leader of ENIGMA. Co-developer of RadialGM; Wrote emake and implemented continuous integration. Also responsible for SDL platform, android support and much much more.
+|- 
+
+
+|}
