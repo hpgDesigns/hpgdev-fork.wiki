@@ -30,19 +30,29 @@ ENIGMA is developed and maintained by a growing number of individuals.
 
 [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/wiki_pics/header_mission-control.png]]
 {| class="wikitable"
-|[[fundies]] ||Defacto leader of ENIGMA. Co-developer of RadialGM; Wrote emake and implemented continuous integration. Also responsible for SDL platform, android support and much much more. 
+|[[ fundies ]] ||Defacto leader of ENIGMA. Co-developer of RadialGM; Wrote emake and implemented continuous integration. Also responsible for SDL platform, android support and much much more. 
 |-
-|[[Josh Ventura]] ||Started the ENIGMA project. Primary developer; wrote most major systems including the parsers. 
+|[[ Josh Ventura ]] ||Started the ENIGMA project. Primary developer; wrote most major systems including the parsers. 
 |-
-|[[IsmAvatar]] || Started the LateralGM project. Also wrote the XLib code that enables ENIGMA to work on Linux, a BBox-based collision system, and a Berkeley sockets-based networking system for ENIGMA. Sponsored a large portion of the funds to getting a dedicated server for the project. 
+|[[ IsmAvatar ]] || Started the LateralGM project. Also wrote the XLib code that enables ENIGMA to work on Linux, a BBox-based collision system, and a Berkeley sockets-based networking system for ENIGMA. Sponsored a large portion of the funds to getting a dedicated server for the project. 
 |-
 |[[Anigma or Goombert]] || Works on the core game engine, author of the Box2D and Bullet physics extensions, also a designer of this Wiki and has documented it a lot, also the lead developer of the C++ rewrite of LateralGM. Goombert is a network, graphics, physics and collision, and just a general developer for ENIGMA, and can also do web and interface development. 
 |
 |}
 {| class="wikitable"
 [[https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/wiki_pics/header_wysiwyg.png]]
-|[[Josh]]  || Creator of JoshEdit the syntax highlighting code editing component used in [[LateralGM]]
+|[[ Josh ]] || Creator of JoshEdit the syntax highlighting code editing component used in [[LateralGM]]
 |-
+|[[IsmAvatar]] || [[LateralGM]] project founder and lead developer, also maintains its current repository. 
+|-
+|[[Anigma or Goombert]] || Lead developer for [[wxENIGMA]] and the founder of its C++ rewrite. 
+|-
+|[[TheSpiritXII]] || [[NaturalGM]] project founder and lead developer, a cross-platform alternative IDE with advanced capabilities and an abstract approach.
+|-
+|[[TimeKillerGames]] || Harbinger of consistent cross-platform widgets in ENIGMA for Windows, macOS, Linux, and FreeBSD. Also the one who ported ENIGMA's X11 platform originally designed for Linux to also run on FreeBSD in the first place, with some major help from fundies. 
+|-
+|}
+
 
 
 |}
