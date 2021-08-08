@@ -1,0 +1,43 @@
+The Wiki is not at a point yet where we feel it can be compiled into an offline version. However, we do have a [[Special:Export|page export extension]] installed that you can use to export pages for now.
+
+This article serves as a high-level overview of the core concepts used in ENIGMA to make games.
+
+{| class="wikitable no-td-border"
+!colspan="3"|Basic
+|-
+|[[File:Draganddrop.png|18px|link=]] || [[Action|Actions]] || A unique drag and drop solution to creating games.
+|-
+|[[File:lightning.png|18px|link=]] || [[Events]] || Fundamental to how your game's logic is processed. They are triggered periodically or when certain conditions have been met.
+|-
+|[[File:tag.png|18px|link=]] || [[Functions]] || Similar to actions but are a more traditional programming concept and require that you write code.
+|-
+|[[File:variable.png|18px|link=]] || [[Variables]] || Store information and data such as how many lives or health a player has.
+|-
+|[[File:resource_constant.png|18px|link=]] || [[Constants]] || Variables that do not change, such as the mathematical constant [[Pi]].
+|-
+|[[File:folder_page.png|18px|link=]] || [[Resources]] || Primary means of organizing your game's content.
+|-
+|[[File:Bug.png|18px|link=]] || [[Debugging]] || Find out why a game is crashing or not performing as expected.
+|-
+|[[File:executable.png|18px|link=]] || [[Redistributing]] || Share your games with other people and create a published version.
+|-
+!colspan="3"|Advanced
+|-
+|[[File:event_joystick.png|18px|link=]] || [[Input]] || Allows the player to interact with the game using various devices.
+|-
+|[[File:Movement.png|18px|link=]] || [[Movement]] || Motion and interactivity are essential to making a game feel active.
+|-
+|[[File:event_collision.png|18px|link=]] || [[Collision Detection]] || A natural consequence of moving objects is that we need to detect when they collide with each other.
+|-
+|[[File:sport_soccer.png|18px|link=]] || [[Physics]] || Some games require more than simple collision detection and need objects to behave as they do in the real world.
+|-
+|[[File:resource_sound.png|18px|link=]] || [[Audio]] || Sound effects and background music help to immerse the player in the game.
+|-
+|[[File:Web.png|18px|link=]] || [[Multiplayer]] || Connecting players together in the same game can often add replay value and create interesting dynamics.
+|-
+|[[File:Event_draw.png|18px|link=]] || [[Rendering|Drawing Things]] || One of the most essential parts of any game is drawing things on the screen.
+|-
+|[[File:Particleeffect.png|18px|link=]] || [[Particle Effects]] || Special effects that make the graphics look more realistic and like objects have physical qualities.
+|-
+|[[File:3D_graphics.png|18px|link=]] || [[3D Graphics]] || Can be used for special effects and to add extra depth to your game.
+|}
