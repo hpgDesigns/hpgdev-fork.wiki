@@ -2,7 +2,7 @@ The recommended way to install ENIGMA on Linux is by using the source code. '''D
 
 '''Arch Linux''' users can follow the [[Install:Arch_Linux|Arch Linux Installation instructions]].
 
-Users who use '''Opensuse''' and/or its derivatives can follow this link [[Opensuse_Setup]].
+Users who use '''Opensuse''' and/or its derivatives can follow this link [[Install:Opensuse]].
 
 * '''Check-out the ENIGMA repo''': The primary way to do this is by referring to the [[Install:Git|Git installation guide]]. In addition, there is an easier method for those of which whom use Debian or Ubuntu based distributions:
 ---------------------------------------------------------
